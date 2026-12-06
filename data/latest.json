@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-05T18:16:54+00:00",
+  "updated_at": "2026-12-06T00:11:48+00:00",
   "national_average": {
-    "e5": 1.885,
-    "e10": 1.826,
-    "diesel": 2.048
+    "e5": 1.87,
+    "e10": 1.811,
+    "diesel": 2.036
   },
   "cities": [
     {
       "name": "Berlin",
-      "station_count": 106,
-      "e5": 1.842,
+      "station_count": 66,
+      "e5": 1.806,
       "e5_cheapest": {
         "brand": "Sprint",
-        "street": "Reuter Str.",
+        "street": "Kniprodestr.",
         "place": "Berlin",
         "price": 1.769
       },
-      "e10": 1.782,
+      "e10": 1.747,
       "e10_cheapest": {
         "brand": "Sprint",
-        "street": "Reuter Str.",
+        "street": "Kniprodestr.",
         "place": "Berlin",
         "price": 1.709
       },
-      "diesel": 2.065,
+      "diesel": 2.052,
       "diesel_cheapest": {
-        "brand": "Supermarkt-Tankstelle",
-        "street": "Bessemer Str.",
+        "brand": "Sprint",
+        "street": "Kniprodestr.",
         "place": "Berlin",
         "price": 2.029
       }
     },
     {
       "name": "Hamburg",
-      "station_count": 105,
-      "e5": 1.962,
+      "station_count": 73,
+      "e5": 1.952,
       "e5_cheapest": {
         "brand": "CleanCar Tankautomat",
         "street": "Steilshooper Allee",
         "place": "Hamburg",
-        "price": 1.899
+        "price": 1.849
       },
-      "e10": 1.902,
+      "e10": 1.892,
       "e10_cheapest": {
         "brand": "CleanCar Tankautomat",
         "street": "Steilshooper Allee",
         "place": "Hamburg",
-        "price": 1.839
+        "price": 1.789
       },
-      "diesel": 2.018,
+      "diesel": 2.006,
       "diesel_cheapest": {
         "brand": "CleanCar Tankautomat",
         "street": "Steilshooper Allee",
         "place": "Hamburg",
-        "price": 1.949
+        "price": 1.919
       }
     },
     {
       "name": "München",
-      "station_count": 107,
-      "e5": 1.844,
+      "station_count": 53,
+      "e5": 1.832,
       "e5_cheapest": {
         "brand": "",
         "street": "Friedenstraße",
         "place": "München",
         "price": 1.808
       },
-      "e10": 1.785,
+      "e10": 1.773,
       "e10_cheapest": {
-        "brand": "ELAN",
-        "street": "Muenchner Str.",
-        "place": "Unterhaching",
-        "price": 1.759
+        "brand": "JET",
+        "street": "FRANKFURTER RING",
+        "place": "MUENCHEN",
+        "price": 1.749
       },
-      "diesel": 2.097,
+      "diesel": 2.089,
       "diesel_cheapest": {
         "brand": "",
         "street": "Friedenstraße",
@@ -83,22 +83,22 @@
     },
     {
       "name": "Köln",
-      "station_count": 79,
-      "e5": 1.859,
+      "station_count": 43,
+      "e5": 1.855,
       "e5_cheapest": {
         "brand": "SH Tankstelle S. Hirlak",
         "street": "Broichstrasse",
         "place": "Köln",
         "price": 1.809
       },
-      "e10": 1.802,
+      "e10": 1.801,
       "e10_cheapest": {
         "brand": "SH Tankstelle S. Hirlak",
         "street": "Broichstrasse",
         "place": "Köln",
         "price": 1.749
       },
-      "diesel": 2.01,
+      "diesel": 2.0,
       "diesel_cheapest": {
         "brand": "SH Tankstelle S. Hirlak",
         "street": "Broichstrasse",
@@ -108,72 +108,72 @@
     },
     {
       "name": "Frankfurt",
-      "station_count": 63,
+      "station_count": 36,
       "e5": 1.839,
       "e5_cheapest": {
-        "brand": "OIL!",
-        "street": "Sprendlinger Landstr. 173",
-        "place": "Offenbach",
+        "brand": "JET",
+        "street": "ODENWALDRING",
+        "place": "OFFENBACH",
         "price": 1.759
       },
       "e10": 1.784,
       "e10_cheapest": {
-        "brand": "OIL!",
-        "street": "Sprendlinger Landstr. 173",
-        "place": "Offenbach",
+        "brand": "JET",
+        "street": "ODENWALDRING",
+        "place": "OFFENBACH",
         "price": 1.699
       },
-      "diesel": 2.065,
+      "diesel": 2.071,
       "diesel_cheapest": {
-        "brand": "OIL!",
-        "street": "Sprendlinger Landstr. 173",
-        "place": "Offenbach",
+        "brand": "JET",
+        "street": "ODENWALDRING",
+        "place": "OFFENBACH",
         "price": 2.019
       }
     },
     {
       "name": "Stuttgart",
-      "station_count": 68,
-      "e5": 1.865,
+      "station_count": 24,
+      "e5": 1.854,
       "e5_cheapest": {
-        "brand": "Supermarkt-Tankstelle",
-        "street": "WANNENRAIN",
-        "place": "ESSLINGEN",
-        "price": 1.829
-      },
-      "e10": 1.805,
-      "e10_cheapest": {
-        "brand": "Supermarkt-Tankstelle",
-        "street": "WANNENRAIN",
-        "place": "ESSLINGEN",
-        "price": 1.769
-      },
-      "diesel": 2.096,
-      "diesel_cheapest": {
-        "brand": "RAN",
-        "street": "Engelbergstr.",
+        "brand": "SCHARR-Tankstelle",
+        "street": "Handwerkstrasse",
         "place": "Stuttgart",
-        "price": 2.039
+        "price": 1.819
+      },
+      "e10": 1.794,
+      "e10_cheapest": {
+        "brand": "SCHARR-Tankstelle",
+        "street": "Handwerkstrasse",
+        "place": "Stuttgart",
+        "price": 1.759
+      },
+      "diesel": 2.092,
+      "diesel_cheapest": {
+        "brand": "Shell",
+        "street": "Stuttgarter Str.",
+        "place": "Ostfildern",
+        "price": 2.069
       }
     },
     {
       "name": "Düsseldorf",
-      "station_count": 63,
-      "e5": 1.855,
+      "station_count": 31,
+      "e5": 1.857,
       "e5_cheapest": {
-        "brand": "Supermarkt-Tankstelle",
-        "street": "BATAVERSTR.",
-        "place": "NEUSS",
+        "brand": "Markant (Tankautomat)",
+        "street": "Oerschbachstr.",
+        "place": "Düsseldorf",
         "price": 1.829
       },
-      "e10": 1.796,
+      "e10": 1.798,
       "e10_cheapest": {
-        "brand": "Supermarkt-Tankstelle",
-        "street": "BATAVERSTR.",
-        "place": "NEUSS",
+        "brand": "Markant (Tankautomat)",
+        "street": "Oerschbachstr.",
+        "place": "Düsseldorf",
         "price": 1.769
       },
-      "diesel": 1.977,
+      "diesel": 1.981,
       "diesel_cheapest": {
         "brand": "Markant (Tankautomat)",
         "street": "Oerschbachstr.",
@@ -183,127 +183,127 @@
     },
     {
       "name": "Leipzig",
-      "station_count": 57,
-      "e5": 1.855,
+      "station_count": 24,
+      "e5": 1.849,
       "e5_cheapest": {
         "brand": "Globus SB Warenhaus",
         "street": "An der Passage",
         "place": "Leipzig",
         "price": 1.838
       },
-      "e10": 1.799,
+      "e10": 1.794,
       "e10_cheapest": {
         "brand": "Globus SB Warenhaus",
         "street": "An der Passage",
         "place": "Leipzig",
         "price": 1.778
       },
-      "diesel": 2.05,
+      "diesel": 2.044,
       "diesel_cheapest": {
         "brand": "Globus SB Warenhaus",
         "street": "An der Passage",
         "place": "Leipzig",
-        "price": 2.038
+        "price": 2.028
       }
     },
     {
       "name": "Dortmund",
-      "station_count": 64,
-      "e5": 1.86,
+      "station_count": 29,
+      "e5": 1.847,
       "e5_cheapest": {
-        "brand": "Supermarkt-Tankstelle",
-        "street": "WULFSHOFSTR.",
+        "brand": "JET",
+        "street": "KLOENNESTR.",
         "place": "DORTMUND",
-        "price": 1.829
+        "price": 1.819
       },
-      "e10": 1.803,
+      "e10": 1.789,
       "e10_cheapest": {
-        "brand": "Supermarkt-Tankstelle",
-        "street": "WULFSHOFSTR.",
+        "brand": "JET",
+        "street": "KLOENNESTR.",
         "place": "DORTMUND",
-        "price": 1.769
+        "price": 1.759
       },
-      "diesel": 1.999,
+      "diesel": 1.992,
       "diesel_cheapest": {
         "brand": "Markant (Tankautomat)",
         "street": "Benninghofer Str.",
         "place": "Dortmund",
-        "price": 1.969
+        "price": 1.949
       }
     },
     {
       "name": "Essen",
-      "station_count": 67,
-      "e5": 1.859,
+      "station_count": 23,
+      "e5": 1.856,
       "e5_cheapest": {
-        "brand": "OIL!",
-        "street": "Oberhauser Straße 2",
-        "place": "Essen",
-        "price": 1.839
+        "brand": "Markant (Tankautomat)",
+        "street": "Zum Bauverein",
+        "place": "Gelsenkirchen",
+        "price": 1.829
       },
-      "e10": 1.8,
+      "e10": 1.798,
       "e10_cheapest": {
-        "brand": "OIL!",
-        "street": "Oberhauser Straße 2",
-        "place": "Essen",
-        "price": 1.779
+        "brand": "Markant (Tankautomat)",
+        "street": "Zum Bauverein",
+        "place": "Gelsenkirchen",
+        "price": 1.769
       },
-      "diesel": 1.996,
+      "diesel": 1.995,
       "diesel_cheapest": {
-        "brand": "SB",
-        "street": "Frankenstraße",
+        "brand": "ARAL",
+        "street": "Rellinghauser Straße",
         "place": "Essen",
-        "price": 1.959
+        "price": 1.969
       }
     },
     {
       "name": "Bremen",
-      "station_count": 53,
-      "e5": 1.991,
+      "station_count": 21,
+      "e5": 1.939,
       "e5_cheapest": {
-        "brand": "OIL!",
-        "street": "Kirchhuchtinger Landstr. 112",
-        "place": "Bremen",
-        "price": 1.909
+        "brand": "RATIO",
+        "street": "Henleinstr.",
+        "place": "Stuhr",
+        "price": 1.899
       },
-      "e10": 1.931,
+      "e10": 1.879,
       "e10_cheapest": {
-        "brand": "OIL!",
-        "street": "Kirchhuchtinger Landstr. 112",
-        "place": "Bremen",
-        "price": 1.849
+        "brand": "RATIO",
+        "street": "Henleinstr.",
+        "place": "Stuhr",
+        "price": 1.839
       },
-      "diesel": 2.085,
+      "diesel": 2.039,
       "diesel_cheapest": {
-        "brand": "ARAL",
-        "street": "Am Lehester Deich",
-        "place": "Bremen",
-        "price": 1.979
+        "brand": "RATIO",
+        "street": "Henleinstr.",
+        "place": "Stuhr",
+        "price": 1.989
       }
     },
     {
       "name": "Dresden",
-      "station_count": 51,
-      "e5": 1.988,
+      "station_count": 21,
+      "e5": 1.948,
       "e5_cheapest": {
-        "brand": "Supermarkt-Tankstelle",
-        "street": "BODERITZER STR.",
-        "place": "BANNEWITZ",
-        "price": 1.959
+        "brand": "Supermarkt",
+        "street": "Weintraubenstr.",
+        "place": "Radebeul",
+        "price": 1.919
       },
-      "e10": 1.928,
+      "e10": 1.888,
       "e10_cheapest": {
-        "brand": "Supermarkt-Tankstelle",
-        "street": "BODERITZER STR.",
-        "place": "BANNEWITZ",
-        "price": 1.899
+        "brand": "Supermarkt",
+        "street": "Weintraubenstr.",
+        "place": "Radebeul",
+        "price": 1.859
       },
-      "diesel": 2.124,
+      "diesel": 2.068,
       "diesel_cheapest": {
-        "brand": "Greenline",
-        "street": "Großenhainer Str.",
-        "place": "Dresden",
-        "price": 2.098
+        "brand": "Supermarkt",
+        "street": "Weintraubenstr.",
+        "place": "Radebeul",
+        "price": 2.039
       }
     }
   ]
