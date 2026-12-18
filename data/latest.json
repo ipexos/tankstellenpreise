@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:08:31+00:00",
+  "updated_at": "2026-12-18T02:12:03+00:00",
   "national_average": {
     "e5": 1.818,
     "e10": 1.76,
@@ -8,22 +8,22 @@
   "cities": [
     {
       "name": "Berlin",
-      "station_count": 63,
-      "e5": 1.769,
+      "station_count": 64,
+      "e5": 1.767,
       "e5_cheapest": {
         "brand": "STAR",
-        "street": "Hansastraße",
+        "street": "Siegfriedstraße",
         "place": "Berlin",
         "price": 1.729
       },
-      "e10": 1.709,
+      "e10": 1.707,
       "e10_cheapest": {
         "brand": "STAR",
-        "street": "Hansastraße",
+        "street": "Siegfriedstraße",
         "place": "Berlin",
         "price": 1.669
       },
-      "diesel": 2.007,
+      "diesel": 2.006,
       "diesel_cheapest": {
         "brand": "Sprint",
         "street": "Kniprodestr.",
@@ -34,14 +34,14 @@
     {
       "name": "Hamburg",
       "station_count": 72,
-      "e5": 1.867,
+      "e5": 1.868,
       "e5_cheapest": {
         "brand": "CleanCar Tankautomat",
         "street": "Steilshooper Allee",
         "place": "Hamburg",
         "price": 1.809
       },
-      "e10": 1.808,
+      "e10": 1.809,
       "e10_cheapest": {
         "brand": "CleanCar Tankautomat",
         "street": "Steilshooper Allee",
@@ -58,8 +58,8 @@
     },
     {
       "name": "München",
-      "station_count": 54,
-      "e5": 1.851,
+      "station_count": 53,
+      "e5": 1.852,
       "e5_cheapest": {
         "brand": "JET",
         "street": "LANDSBERGER STR.",
@@ -183,8 +183,8 @@
     },
     {
       "name": "Leipzig",
-      "station_count": 23,
-      "e5": 1.824,
+      "station_count": 24,
+      "e5": 1.825,
       "e5_cheapest": {
         "brand": "Globus SB Warenhaus",
         "street": "An der Passage",
@@ -198,7 +198,7 @@
         "place": "Leipzig",
         "price": 1.749
       },
-      "diesel": 1.985,
+      "diesel": 1.986,
       "diesel_cheapest": {
         "brand": "Supermarkt",
         "street": "Torgauer Str.",
@@ -283,22 +283,22 @@
     },
     {
       "name": "Dresden",
-      "station_count": 18,
-      "e5": 1.814,
+      "station_count": 19,
+      "e5": 1.813,
       "e5_cheapest": {
         "brand": "Greenline",
         "street": "Großenhainer Str.",
         "place": "Dresden",
         "price": 1.798
       },
-      "e10": 1.757,
+      "e10": 1.756,
       "e10_cheapest": {
         "brand": "STAR",
         "street": "Großenhainer Straße",
         "place": "Dresden",
         "price": 1.739
       },
-      "diesel": 1.99,
+      "diesel": 1.988,
       "diesel_cheapest": {
         "brand": "Supermarkt",
         "street": "Weintraubenstr.",
