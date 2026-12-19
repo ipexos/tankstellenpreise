@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:01:29+00:00",
+  "updated_at": "2026-12-19T01:58:14+00:00",
   "national_average": {
     "e5": 1.861,
     "e10": 1.802,
@@ -8,15 +8,15 @@
   "cities": [
     {
       "name": "Berlin",
-      "station_count": 62,
-      "e5": 1.808,
+      "station_count": 65,
+      "e5": 1.809,
       "e5_cheapest": {
         "brand": "Q1",
         "street": "Mariendorfer Damm",
         "place": "Berlin",
         "price": 1.719
       },
-      "e10": 1.749,
+      "e10": 1.75,
       "e10_cheapest": {
         "brand": "ARAL",
         "street": "Schöneberger Straße",
@@ -48,7 +48,7 @@
         "place": "Hamburg",
         "price": 1.739
       },
-      "diesel": 2.019,
+      "diesel": 2.016,
       "diesel_cheapest": {
         "brand": "CleanCar Tankautomat",
         "street": "Steilshooper Allee",
@@ -58,7 +58,7 @@
     },
     {
       "name": "München",
-      "station_count": 54,
+      "station_count": 53,
       "e5": 1.833,
       "e5_cheapest": {
         "brand": "ALLGUTH",
@@ -73,7 +73,7 @@
         "place": "MUENCHEN",
         "price": 1.729
       },
-      "diesel": 2.126,
+      "diesel": 2.125,
       "diesel_cheapest": {
         "brand": "JET",
         "street": "LANDSBERGER STR.",
@@ -183,7 +183,7 @@
     },
     {
       "name": "Leipzig",
-      "station_count": 23,
+      "station_count": 22,
       "e5": 1.889,
       "e5_cheapest": {
         "brand": "Globus SB Warenhaus",
@@ -233,22 +233,22 @@
     },
     {
       "name": "Essen",
-      "station_count": 23,
-      "e5": 1.899,
+      "station_count": 22,
+      "e5": 1.901,
       "e5_cheapest": {
         "brand": "ESSO",
         "street": "AKTIENSTR. 34 A",
         "place": "ESSEN",
         "price": 1.779
       },
-      "e10": 1.839,
+      "e10": 1.842,
       "e10_cheapest": {
         "brand": "Freie Tankstelle",
         "street": "Aktienstr.",
         "place": "Mülheim a.d. Ruhr",
         "price": 1.719
       },
-      "diesel": 2.049,
+      "diesel": 2.051,
       "diesel_cheapest": {
         "brand": "Freie Tankstelle",
         "street": "Aktienstr.",
@@ -283,25 +283,25 @@
     },
     {
       "name": "Dresden",
-      "station_count": 20,
-      "e5": 1.931,
+      "station_count": 21,
+      "e5": 1.928,
       "e5_cheapest": {
-        "brand": "Access",
-        "street": "Langer Weg",
+        "brand": "STAR",
+        "street": "Dohnaer Straße",
         "place": "Dresden",
         "price": 1.879
       },
-      "e10": 1.871,
+      "e10": 1.868,
       "e10_cheapest": {
-        "brand": "Access",
-        "street": "Langer Weg",
+        "brand": "STAR",
+        "street": "Dohnaer Straße",
         "place": "Dresden",
         "price": 1.819
       },
-      "diesel": 2.062,
+      "diesel": 2.061,
       "diesel_cheapest": {
-        "brand": "Access",
-        "street": "Langer Weg",
+        "brand": "STAR",
+        "street": "Dohnaer Straße",
         "place": "Dresden",
         "price": 2.029
       }
