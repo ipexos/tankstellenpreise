@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:27:32+00:00",
+  "updated_at": "2026-12-20T02:06:12+00:00",
   "national_average": {
     "e5": 1.833,
     "e10": 1.774,
@@ -8,7 +8,7 @@
   "cities": [
     {
       "name": "Berlin",
-      "station_count": 65,
+      "station_count": 63,
       "e5": 1.769,
       "e5_cheapest": {
         "brand": "STAR",
@@ -33,7 +33,7 @@
     },
     {
       "name": "Hamburg",
-      "station_count": 72,
+      "station_count": 74,
       "e5": 1.899,
       "e5_cheapest": {
         "brand": "CleanCar Tankautomat",
@@ -58,7 +58,7 @@
     },
     {
       "name": "München",
-      "station_count": 54,
+      "station_count": 53,
       "e5": 1.822,
       "e5_cheapest": {
         "brand": "ALLGUTH",
@@ -273,7 +273,7 @@
         "place": "Stuhr",
         "price": 1.739
       },
-      "diesel": 1.961,
+      "diesel": 1.96,
       "diesel_cheapest": {
         "brand": "RATIO",
         "street": "Henleinstr.",
