@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:51:11+00:00",
+  "updated_at": "2026-12-26T03:26:30+00:00",
   "national_average": {
     "e5": 1.848,
     "e10": 1.789,
@@ -33,7 +33,7 @@
     },
     {
       "name": "Hamburg",
-      "station_count": 73,
+      "station_count": 74,
       "e5": 1.933,
       "e5_cheapest": {
         "brand": "CleanCar Tankautomat",
@@ -41,14 +41,14 @@
         "place": "Hamburg",
         "price": 1.819
       },
-      "e10": 1.875,
+      "e10": 1.874,
       "e10_cheapest": {
         "brand": "CleanCar Tankautomat",
         "street": "Steilshooper Allee",
         "place": "Hamburg",
         "price": 1.759
       },
-      "diesel": 2.014,
+      "diesel": 2.013,
       "diesel_cheapest": {
         "brand": "SVG",
         "street": "Bullerdeich",
@@ -58,7 +58,7 @@
     },
     {
       "name": "München",
-      "station_count": 53,
+      "station_count": 52,
       "e5": 1.875,
       "e5_cheapest": {
         "brand": "JET",
@@ -66,14 +66,14 @@
         "place": "MUENCHEN",
         "price": 1.779
       },
-      "e10": 1.813,
+      "e10": 1.814,
       "e10_cheapest": {
         "brand": "JET",
         "street": "LANDSBERGER STR.",
         "place": "MUENCHEN",
         "price": 1.719
       },
-      "diesel": 2.127,
+      "diesel": 2.126,
       "diesel_cheapest": {
         "brand": "JET",
         "street": "LANDSBERGER STR.",
@@ -233,7 +233,7 @@
     },
     {
       "name": "Essen",
-      "station_count": 23,
+      "station_count": 24,
       "e5": 1.803,
       "e5_cheapest": {
         "brand": "Markant (Tankautomat)",
