@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T23:46:47+00:00",
+  "updated_at": "2026-12-27T02:53:53+00:00",
   "national_average": {
     "e5": 1.849,
-    "e10": 1.79,
+    "e10": 1.789,
     "diesel": 2.034
   },
   "cities": [
@@ -33,7 +33,7 @@
     },
     {
       "name": "Hamburg",
-      "station_count": 73,
+      "station_count": 74,
       "e5": 1.931,
       "e5_cheapest": {
         "brand": "CleanCar Tankautomat",
@@ -41,7 +41,7 @@
         "place": "Hamburg",
         "price": 1.819
       },
-      "e10": 1.873,
+      "e10": 1.872,
       "e10_cheapest": {
         "brand": "CleanCar Tankautomat",
         "street": "Steilshooper Allee",
@@ -58,7 +58,7 @@
     },
     {
       "name": "München",
-      "station_count": 53,
+      "station_count": 52,
       "e5": 1.851,
       "e5_cheapest": {
         "brand": "JET",
@@ -73,7 +73,7 @@
         "place": "MUENCHEN",
         "price": 1.719
       },
-      "diesel": 2.137,
+      "diesel": 2.138,
       "diesel_cheapest": {
         "brand": "JET",
         "street": "LANDSBERGER STR.",
